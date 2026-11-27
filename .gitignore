@@ -1,0 +1,16 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# Build output
+bin/
+obj/
+
+# IDE and local environment files
+*.userprefs
+*.rsuser
+
+# Local database and secrets
+*.env
+appsettings.Local.json
